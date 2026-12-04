@@ -183,7 +183,7 @@ export function AnalyticsPage() {
         <EmptyState
           icon={<BarChart3 className="h-6 w-6" />}
           title={`No tracking data for ${formatMonthTitle(selectedMonth)}`}
-          description="Create habits and check them off daily, or load sample data in Settings to explore monthly reports."
+          description="Create habits and check them off daily to see your monthly reports and consistency trends."
           action={
             <Link
               to="/habits"
